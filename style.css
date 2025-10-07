@@ -1,0 +1,103 @@
+/* ===== Reset ===== */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+  
+  body {
+    font-family: "Poppins", sans-serif;
+    color: #333;
+    line-height: 1.6;
+    background: #f5f8fc;
+  }
+  
+  .container {
+    width: 90%;
+    max-width: 900px;
+    margin: auto;
+  }
+  
+  /* ===== Header ===== */
+  header {
+    background: linear-gradient(135deg, #0077ff, #00b4ff);
+    color: white;
+    padding: 40px 0;
+    border-bottom: 5px solid #005ccc;
+  }
+  
+  .header-content {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+  }
+  
+  .avatar {
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    border: 3px solid white;
+    object-fit: cover;
+  }
+  
+  .contact {
+    list-style: none;
+    margin-top: 10px;
+  }
+  
+  .contact li {
+    margin-bottom: 4px;
+  }
+  
+  .position {
+    margin-top: 4px;
+    font-style: italic;
+  }
+  
+  /* ===== Sections ===== */
+  main section {
+    margin: 25px 0;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+  }
+  
+  h1, h2, h3 {
+    color: hsl(210, 13%, 94%);
+    margin-bottom: 10px;
+  }
+  
+  ul {
+    margin-left: 20px;
+  }
+  
+  .skills li {
+    background: #e8f0fe;
+    padding: 6px 10px;
+    display: inline-block;
+    margin: 6px;
+    border-radius: 8px;
+  }
+  
+  /* ===== Footer ===== */
+  footer {
+    text-align: center;
+    padding: 20px;
+    background: #222;
+    color: #ccc;
+    margin-top: 30px;
+  }
+  
+  /* ===== Responsive ===== */
+  @media (max-width: 600px) {
+    .header-content {
+      flex-direction: column;
+      text-align: center;
+    }
+    .avatar {
+      width: 120px;
+      height: 120px;
+    }
+  }
+  
